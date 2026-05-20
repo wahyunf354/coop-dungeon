@@ -1,0 +1,29 @@
+{
+  "name": "coop-dungeon",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "bun server.ts",
+    "build": "next build",
+    "start": "NODE_ENV=production bun server.ts",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.3.0",
+    "express": "^4.21.2",
+    "next": "15.3.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.8.1",
+    "tailwindcss": "^4.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.1",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tsx": "^4.19.2",
+    "typescript": "^5"
+  }
+}
